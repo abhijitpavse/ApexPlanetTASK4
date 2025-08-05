@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Abhijit's Task 4 Website</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <ul>
+      <li><a href="#portfolio">Portfolio</a></li>
+      <li><a href="#todo">To-Do List</a></li>
+      <li><a href="#products">Product Listing</a></li>
+    </ul>
+  </nav>
+
+  <!-- Portfolio Section -->
+  <section id="portfolio">
+    <h1>Welcome to My Portfolio</h1>
+    <p>Hi! I'm Abhijit — a frontend developer passionate about building clean, interactive, and responsive user interfaces using HTML, CSS, and JavaScript.</p>
+
+    <div class="projects">
+      <div class="project-card">
+        <div class="card-inner">
+          <div class="card-front">
+            <img src="https://tse3.mm.bing.net/th/id/OIP.Y5t8i2SKMWF8PwSB_gDVZwHaHa?pid=Api&P=0&h=180" alt="Hang Man">
+          </div>
+          <div class="card-back">
+            <p>A Hang Man game fully Python builded </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="card-inner">
+          <div class="card-front">
+            <img src="https://tse3.mm.bing.net/th/id/OIP.zujH92eO82AfGmsd2HxysgHaJv?pid=Api&P=0&h=180" alt="Calculator">
+          </div>
+          <div class="card-back">
+            <p>A fully functional calculator with modern UI and dark/light modes.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="card-inner">
+          <div class="card-front">
+            <img src="https://tse4.mm.bing.net/th/id/OIP.IVnbdHO7M1MZLaikgIOoGAHaHa?pid=Api&P=0&h=180" alt="Simple Chatbot">
+          </div>
+          <div class="card-back">
+            <p>A simple Chatbot that replies your simple Query.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Contact -->
+    <div class="contact">
+      <hr class="section-divider">
+      <h2>Contact Me</h2>
+      <p>Email: abhi@gmail.com</p>
+      <p>Phone: +91 0101010101</p>
+    </div>
+  </section>
+
+  <!-- To-Do List -->
+  <section id="todo">
+    <hr class="section-divider">
+    <h2>My To-Do List</h2>
+    <div class="todo-container">
+      <input type="text" id="todo-input" placeholder="Add a new task...">
+      <button onclick="addTodo()">Add</button>
+      <ul id="todo-list"></ul>
+    </div>
+  </section>
+
+  <!-- Product Listing -->
+  <section id="products">
+    <hr class="section-divider">
+    <h2>Product Listings</h2>
+    <div class="filters">
+      <input type="text" id="searchInput" placeholder="Search..." onkeyup="filterProducts()">
+      <select id="sortSelect" onchange="sortProducts()">
+        <option value="default">Sort by</option>
+        <option value="asc">Price: Low to High</option>
+        <option value="desc">Price: High to Low</option>
+      </select>
+      <select id="categorySelect" onchange="filterProducts()">
+        <option value="all">All Categories</option>
+        <option value="audio">Audio</option>
+        <option value="accessories">Accessories</option>
+        <option value="wearables">Wearables</option>
+      </select>
+      <label for="priceRange">
+        Price: <input type="range" id="priceRange" min="0" max="500" step="10" value="500" oninput="updatePrice()">
+        <span id="priceValue">500</span>
+      </label>
+    </div>
+    <div class="product-container" id="productContainer"></div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Abhijit | All Rights Reserved</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,144 @@
+/* General */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f7f9fc;
+  color: #333;
+}
+h1, h2 {
+  text-align: center;
+  color: #0a4d68;
+}
+.section-divider {
+  margin: 40px auto;
+  width: 80%;
+  border-top: 2px solid #ddd;
+}
+
+/* Navbar */
+nav {
+  background-color: #0a4d68;
+  padding: 1rem;
+}
+nav ul {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Projects */
+.projects {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 2rem;
+}
+.project-card {
+  width: 300px;
+  height: 200px;
+  perspective: 1000px;
+}
+.card-inner {
+  width: 100%;
+  height: 100%;
+  transition: transform 0.6s;
+  transform-style: preserve-3d;
+  position: relative;
+}
+.project-card:hover .card-inner {
+  transform: rotateY(180deg);
+}
+.card-front, .card-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  border-radius: 8px;
+  overflow: hidden;
+}
+.card-front img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.card-back {
+  background-color: #fefefe;
+  transform: rotateY(180deg);
+  padding: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* To-Do */
+.todo-container {
+  text-align: center;
+  margin: 2rem;
+}
+#todo-input {
+  padding: 10px;
+  width: 250px;
+}
+button {
+  padding: 10px 20px;
+  background-color: #0a4d68;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+#todo-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 1rem;
+}
+#todo-list li {
+  padding: 8px;
+  background: #e3f2fd;
+  margin: 5px auto;
+  width: 300px;
+}
+
+/* Products */
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  margin: 1rem;
+}
+.product-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  padding: 1rem;
+}
+.product {
+  border: 1px solid #ddd;
+  padding: 1rem;
+  border-radius: 8px;
+  width: 200px;
+  background-color: #ffffff;
+}
+.product img {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 1rem;
+  background-color: #0a4d68;
+  color: white;
+}
